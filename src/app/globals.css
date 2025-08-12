@@ -1,0 +1,46 @@
+body {
+margin:0;
+
+}
+.container {
+width: 800px;
+  margin:  400 auto;
+}
+ .post{
+ background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #eaeaea;
+  margin-bottom: 20px;
+}
+.post.title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.post.content{
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+
+.skeleton {
+  animation:wireframe 1.5s infinite;
+}
+@keyframes wireframe {
+  0% {
+    background-color: #e2e2e2
+  }
+  50% {
+    background-color: #d3d3d3
+  }
+  100% {
+    background-color: #e2e2e2
+  }
+}
+.skeleton-title,.skeleton-line {
+  background-color: #e0e0e0;
+  border-radius: 4px;
+
+}
