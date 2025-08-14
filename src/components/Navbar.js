@@ -14,6 +14,11 @@ export default function Navbar() {
         <Link href="/contact">Contact</Link>
         <Link href="/customhook">Custom Hook Example</Link>
         <Link href ="/params">Params</Link>
+        <Link href="/advnext"> ADVNext</Link>
+        <Link href="/advnext/isr"> ADV ISR Page</Link>
+        <Link href="/advnext/swr"> ADV SWR Page</Link>
+        <Link href="/advnext/isr-swr-comb"> ISR-SWR Combined Page</Link>
+
       </div>
       <style jsx>{`
         .navlink {
